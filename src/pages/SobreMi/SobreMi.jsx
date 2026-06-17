@@ -7,13 +7,13 @@ const SobreMi = () => {
             <header >
                 <h1 className="titulo-sobre-mi">Conociendo a Patri Lago</h1>
                 <p className="subtitulo-sobre-mi">
-                    Desarrolladora frontend enfocada en proyectos claros, escalables y usables
+                    Desarrolladora full stack enfocada en proyectos claros, escalables y usables
                 </p>
             </header>
 
             <article className="introduccion-sobre-mi">
                 <p>
-                    Mi nombre es <span>Patri Lago</span> y soy desarrolladora frontend con interés en crear aplicaciones claras, funcionales y bien pensadas. Disfruto entendiendo la lógica detrás del código y transformando ideas en productos digitales usables y coherentes.
+                    Mi nombre es <span>Patri Lago</span> y soy desarrolladora full stack con interés en crear aplicaciones claras, funcionales y bien pensadas. Disfruto entendiendo la lógica detrás del código y transformando ideas en productos digitales usables y coherentes.
                 </p>
 
                 <p>
